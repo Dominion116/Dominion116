@@ -1,26 +1,54 @@
-<h1>Hi there, I'm Dominion! 👋<h1>
+# Hi, I'm Dominion 👋
 
-<h3>Blockchain Developer | Smart Contract Engineer | Web3 Enthusiast<h3>
+**Full-stack blockchain developer at [Web3Nova](https://www.web3nova.org/).** I build smart contracts and the apps around them, across EVM chains, Stacks and Sui. Lately I've been working on AI agents, confidential contracts (FHE) and onchain payments.
 
-<h5>Welcome to my GitHub! I'm a passionate blockchain developer with years of experience building decentralized applications and smart contracts. I love creating innovative solutions in the Web3 space and contributing to the future of decentralized technology.<h5>
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=vercel&logoColor=white)](https://dominionli.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/dominionoyewale)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/dominionli)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@limbotech116)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:limbotech116@gmail.com)
 
-## 🌐 Socials:
-[![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@https://medium.com/@limbotech116) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/Travishtech) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:limbotech116@gmail.com) 
+## Featured projects
 
-# 💻 Tech Stack:
-![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Perl](https://img.shields.io/badge/perl-%2339457E.svg?style=for-the-badge&logo=perl&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![OpenSea](https://img.shields.io/badge/OpenSea-%232081E2.svg?style=for-the-badge&logo=opensea&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Dominion116&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Dominion116&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Dominion116&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[Anceps](https://github.com/Dominion116/anceps)** · [live](https://ancepss.vercel.app) | Four AI agents build the same spec separately. Where their programs disagree, it finds the unclear sentence. | TypeScript, Python, React |
+| **[Tamga](https://github.com/Dominion116/tamga)** · [play](https://tamgagame.pages.dev) | A pixel-art story game with card and bluffing tables where every hidden hand is encrypted onchain. | Solidity, Zama FHEVM, Phaser, React |
+| **[Relay](https://github.com/Dominion116/Relay)** · [live](https://relayx402.vercel.app) | Pay-per-request data for AI agents and developers, settled in USDC on Base. | TypeScript, x402 |
+| **[Forrel](https://github.com/Dominion116/forrel)** · [live](https://forrelonq.vercel.app) | An onchain log of software releases signed with post-quantum keys. | Solidity, Foundry, TypeScript |
+| **[PredictStack](https://github.com/Dominion116/PredictStack)** · [live](https://predict-stack.vercel.app) | A prediction market on Stacks, with YES/NO bets in STX and onchain settlement. | Clarity, TypeScript |
+| **[Floe](https://github.com/Dominion116/Floe)** · [live](https://floeonsui.vercel.app) | Send money on Sui with a link. The recipient claims it with a Google login, with no wallet or gas needed. | Move, Next.js |
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Dominion116&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+**Also worth a look:** [Salda](https://github.com/Dominion116/Salda) (nets out what businesses owe each other), [Sortis](https://github.com/Dominion116/Sortis) (confidential prize savings) and [Agent Ada](https://github.com/Dominion116/Agent-Ada) (stablecoin treasury agent on Celo).
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Dominion116&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## Open source
+
+A few of my merged contributions:
+
+- **[facilpay-contracts #153](https://github.com/Facil-Pay/facilpay-contracts/pull/153)**: batch escrow creation for bulk merchant operations
+- **[EventHorizon #336](https://github.com/soroventures/EventHorizon/pull/336)**: automated dividend distribution based on staking events
+
+[See all my merged pull requests →](https://github.com/search?q=author%3ADominion116+type%3Apr+is%3Amerged+-user%3ADominion116&type=pullrequests)
+
+## Tech stack
+
+**Smart contracts:** Solidity, Clarity, Move, Rust, Foundry<br>
+**Frontend:** TypeScript, React, Next.js, Tailwind CSS<br>
+**Backend:** Node.js, Express, Python, MongoDB, PostgreSQL
+
+## GitHub activity
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Dominion116&show_icons=true&hide_border=true&hide=issues&theme=github_dark">
+    <img height="165" alt="Dominion's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Dominion116&show_icons=true&hide_border=true&hide=issues">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Dominion116&layout=compact&hide_border=true&hide=html,css&theme=github_dark">
+    <img height="165" alt="Dominion's most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dominion116&layout=compact&hide_border=true&hide=html,css">
+  </picture>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Dominion116&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Have a project in mind? [Send me an email](mailto:limbotech116@gmail.com).
